@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../tests/ApiSqlDatabaseResilience.Tests/ApiSqlDatabaseResilience.Tests.csproj" />
+  <Project Path="ApiSqlDatabaseResilience.csproj" />
+</Solution>
